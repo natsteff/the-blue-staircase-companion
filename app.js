@@ -401,12 +401,16 @@ function render() {
   const chapter = selectedChapter();
   const target = byId('notebook');
   const traveler = section === 'travelers';
-  const cumulative = byId('scope').value === 'through';
-  const view = traveler ? section : `${section}:${chapter.number}:${cumulative}`;
+  const scope = byId('scope').value;
+  const allChapters = scope === 'all';
+  const cumulative = scope !== 'chapter';
+  const view = traveler ? section : `${section}:${chapter.number}:${scope}`;
   if (previousNotebookView) notebookPositions.set(previousNotebookView, notebookScroll.scrollTop);
   previousNotebookView = view;
   const restoreScroll = () => { notebookScroll.scrollTop = notebookPositions.get(view) || 0; };
-  const chapters = cumulative ? book.chapters.filter(item => item.number <= chapter.number) : [chapter];
+  const chapters = cumulative
+    ? book.chapters.filter(item => item.number <= (allChapters ? book.latestReleasedChapter : chapter.number))
+    : [chapter];
   target.classList.toggle('case-page', section === 'case');
   target.classList.toggle('spanish-page', section === 'spanish');
   target.classList.toggle('travelers-page', traveler);
@@ -423,7 +427,8 @@ function render() {
     return;
   }
   const margin = node('header', '', 'chapter-margin');
-  const label = (cumulative ? 'Through Chapter ' : 'Chapter ') + chapter.number;
+  const label = allChapters ? 'All Chapters · Spoilers'
+    : (cumulative ? 'Through Chapter ' : 'Chapter ') + chapter.number;
   margin.append(node('p', label, 'chapter-number'), node('h2', chapter.title));
   if (section === 'spanish' && chapter.spanishTitle) {
     const subtitle = node('em', chapter.spanishTitle);
@@ -515,7 +520,7 @@ function openQuiz() {
   let masteryChanged = false;
   const travel = book.travelers?.vocabulary ?? [];
   const chapters = book.chapters.filter(chapter => chapter.number <= book.latestReleasedChapter);
-  const currentChapter = selectedChapter().number;
+  const currentChapter = byId('scope').value === 'all' ? book.latestReleasedChapter : selectedChapter().number;
   const reveals = new Map(Object.entries(book.translationReveals ?? {})
     .map(([phrase, number]) => [speechKey(phrase), number]));
   const cards = quizCards([...travel, ...chapters.flatMap(chapter => chapter.vocabulary)])
@@ -864,7 +869,11 @@ async function start() {
   chapter.disabled = false;
   chapter.addEventListener('change', render);
   byId('travelers').hidden = !book.travelers;
-  byId('scope').addEventListener('change', render);
+  const scope = byId('scope');
+  if (book.plannedChapters && book.latestReleasedChapter === book.plannedChapters) {
+    scope.add(new Option('All Chapters (Spoilers)', 'all'));
+  }
+  scope.addEventListener('change', render);
   const sort = byId('vocabulary-sort');
   sort.setAttribute('aria-checked', String(sortAlphabetically));
   sort.addEventListener('click', () => {

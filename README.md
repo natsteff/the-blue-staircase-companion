@@ -8,7 +8,7 @@
   <a href="https://natsteff.github.io/the-blue-staircase-companion/"><img alt="Open TBS Companion App" src="https://img.shields.io/badge/Open%20Companion-205275?style=for-the-badge"></a>
 </p>
 
-**CHAPTERS 1–12 · Companion v0.11.7 · Redevelopment Draft 06**
+**CHAPTERS 1–12 · Companion v0.11.8 · Redevelopment Draft 06**
 
 The Companion App includes a built-in e-reader for the current draft. Tap underlined Spanish words and phrases to hear them in Mexican Spanish as you read.
 
