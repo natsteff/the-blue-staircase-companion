@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "data/notebooks.json"
 MANIFEST = ROOT / "audio/manifest.json"
 PUBLISHED_BOOKS = (
+    "books/The Blue Staircase - Chapters 1-12 - Redevelopment Draft 06.epub",
     "books/The Blue Staircase - Chapters 1-9 - Redevelopment Draft 05.epub",
     "books/The Blue Staircase - Chapters 1-6 - Redevelopment Draft 04.epub",
     "books/The Blue Staircase - Chapters 1-6 - Redevelopment Draft 03.epub",

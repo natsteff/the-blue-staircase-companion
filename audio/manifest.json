@@ -470,6 +470,209 @@
       "file": "audio/087a3f227642582bde5b.wav",
       "status": "generated"
     },
+    "62a365fb70d2ecf61124": {
+      "text": "Más café, por favor",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/62a365fb70d2ecf61124.wav",
+      "status": "generated"
+    },
+    "e6c40bd15c4300252e12": {
+      "text": "El aire acondicionado hace mucho ruido por la noche",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/e6c40bd15c4300252e12.wav",
+      "status": "generated"
+    },
+    "c1a9e67b00bfc6f3fed2": {
+      "text": "¿Desde anoche?",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/c1a9e67b00bfc6f3fed2.wav",
+      "status": "generated"
+    },
+    "b4b3664e8300b3a36874": {
+      "text": "¿Desde ayer?",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/b4b3664e8300b3a36874.wav",
+      "status": "generated"
+    },
+    "7096504cdc8b531a8907": {
+      "text": "Sí, desde anoche",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/7096504cdc8b531a8907.wav",
+      "status": "generated"
+    },
+    "c6f79aceb941fa3620f7": {
+      "text": "Ya no hace ruido",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/c6f79aceb941fa3620f7.wav",
+      "status": "generated"
+    },
+    "222048aa67643724ca30": {
+      "text": "Exactamente",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/222048aa67643724ca30.wav",
+      "status": "generated"
+    },
+    "a27f1c75b6dacdd5e4f3": {
+      "text": "Muchas gracias",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/a27f1c75b6dacdd5e4f3.wav",
+      "status": "generated"
+    },
+    "d8513cf56aa0e5edaf68": {
+      "text": "¿Tienen una cita?",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/d8513cf56aa0e5edaf68.wav",
+      "status": "generated"
+    },
+    "388395bdfb8d7b88cddc": {
+      "text": "Tenemos una cita con el inspector Salazar",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/388395bdfb8d7b88cddc.wav",
+      "status": "generated"
+    },
+    "6200bdd925b16dc31665": {
+      "text": "En unos minutos",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/6200bdd925b16dc31665.wav",
+      "status": "generated"
+    },
+    "873a14b899ec3d857ca2": {
+      "text": "¿Adentro o afuera?",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/873a14b899ec3d857ca2.wav",
+      "status": "generated"
+    },
+    "103c1f11b1bac7b46eaa": {
+      "text": "Afuera, por favor",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/103c1f11b1bac7b46eaa.wav",
+      "status": "generated"
+    },
+    "80e8ae082c6df293d39e": {
+      "text": "¿Nos puede traer también un poco de pan tostado?",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/80e8ae082c6df293d39e.wav",
+      "status": "generated"
+    },
+    "3c6ada7f1a8bc9b55fa1": {
+      "text": "Claro que sí",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/3c6ada7f1a8bc9b55fa1.wav",
+      "status": "generated"
+    },
+    "e5936219673c858b3ab7": {
+      "text": "Tenemos que salir temprano mañana",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/e5936219673c858b3ab7.wav",
+      "status": "generated"
+    },
+    "bd21a5553657cb397f0e": {
+      "text": "Al aeropuerto de Cancún",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/bd21a5553657cb397f0e.wav",
+      "status": "generated"
+    },
+    "b359562bd23f1a69faa1": {
+      "text": "¿A qué hora sale su vuelo?",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/b359562bd23f1a69faa1.wav",
+      "status": "generated"
+    },
+    "a2af1171bce897fb1c8f": {
+      "text": "¿Cuánto tiempo se tarda en llegar?",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/a2af1171bce897fb1c8f.wav",
+      "status": "generated"
+    },
+    "c600d487dcb93924666e": {
+      "text": "¿Podría confirmar la hora por escrito?",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/c600d487dcb93924666e.wav",
+      "status": "generated"
+    },
+    "0cbb220710ad3d146b6a": {
+      "text": "Por supuesto",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/0cbb220710ad3d146b6a.wav",
+      "status": "generated"
+    },
+    "f70adb1d47b152f7132e": {
+      "text": "¿Ya se van?",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/f70adb1d47b152f7132e.wav",
+      "status": "generated"
+    },
+    "d243fb3961a2ac8aca4e": {
+      "text": "Mañana. Volvemos a casa",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/d243fb3961a2ac8aca4e.wav",
+      "status": "generated"
+    },
+    "1da26ce49003287a5af2": {
+      "text": "Muchísimo",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/1da26ce49003287a5af2.wav",
+      "status": "generated"
+    },
+    "0788319adae4455514ae": {
+      "text": "Que les vaya bien",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/0788319adae4455514ae.wav",
+      "status": "generated"
+    },
+    "13d92156dc0318a4f1c2": {
+      "text": "Gracias por todo",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/13d92156dc0318a4f1c2.wav",
+      "status": "generated"
+    },
+    "dfc1bb58f9095bcd1cdb": {
+      "text": "Espero que nos volvamos a ver",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/dfc1bb58f9095bcd1cdb.wav",
+      "status": "generated"
+    },
+    "8afd764f47d54c82a9e5": {
+      "text": "Cuídense",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/8afd764f47d54c82a9e5.wav",
+      "status": "generated"
+    },
+    "f44c97315264b879ce5d": {
+      "text": "Hasta la próxima",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/f44c97315264b879ce5d.wav",
+      "status": "generated"
+    },
     "87d73033cc7339318cae": {
       "text": "Por favor",
       "voice": "Paulina",
@@ -636,6 +839,20 @@
       "voice": "Paulina",
       "locale": "es-MX",
       "file": "audio/e1bc31499b431a528b97.wav",
+      "status": "generated"
+    },
+    "474b21ddb3536ba5cdfa": {
+      "text": "En el patio",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/474b21ddb3536ba5cdfa.wav",
+      "status": "generated"
+    },
+    "cdd0c32da7c8d2368e96": {
+      "text": "Mirando hacia atrás",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/cdd0c32da7c8d2368e96.wav",
       "status": "generated"
     }
   }

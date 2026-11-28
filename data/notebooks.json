@@ -1,6 +1,6 @@
 {
-  "bookVersion": "redevelopment-draft-05",
-  "latestReleasedChapter": 9,
+  "bookVersion": "redevelopment-draft-06",
+  "latestReleasedChapter": 12,
   "chapters": [
     {
       "number": 1,
@@ -497,6 +497,207 @@
         "**Eso es todo** is a useful way to finish an order.",
         "**Lo siento mucho** expresses sympathy. A short, sincere phrase can be more appropriate than trying to say something complicated."
       ]
+    },
+    {
+      "number": 10,
+      "title": "In the Courtyard",
+      "spanishTitle": "En el patio",
+      "intro": "Wednesday, Day Eleven. Spanish in order of encounter.",
+      "vocabulary": [
+        [
+          "Más café, por favor",
+          "More coffee, please",
+          "Adapts a familiar breakfast expression"
+        ],
+        [
+          "El aire acondicionado hace mucho ruido por la noche",
+          "The air conditioning makes a lot of noise at night",
+          "Explains a hotel problem"
+        ],
+        [
+          "¿Desde anoche?",
+          "Since last night?",
+          "Initially uncertain; receptionist clarifies"
+        ],
+        [
+          "¿Desde ayer?",
+          "Since yesterday?",
+          "Receptionist supplies meaning"
+        ],
+        [
+          "Sí, desde anoche",
+          "Yes, since last night",
+          "Confirms when the problem began"
+        ],
+        [
+          "Ya no hace ruido",
+          "It doesn't make noise anymore",
+          "Recognizes ruido and infers the change"
+        ],
+        [
+          "Exactamente",
+          "Exactly",
+          "Understands confirmation"
+        ],
+        [
+          "Muchas gracias",
+          "Thank you very much",
+          "Uses naturally"
+        ]
+      ],
+      "evidence": [],
+      "notes": "**What I know:** Clara shared Graham's recorded message about his last conversation with Charles. The solicitor's clarification places the signing on Thursday morning, although Graham described Charles as having just signed on Wednesday evening. Clara has shared the recording with Salazar. Graham told Clara he had discouraged Evelyn from giving her the letter on Monday evening, although Evelyn told us she made that decision on Tuesday morning. I have reported the discrepancy. Lucía has identified differences in the hotel reception receipts.\n\n**What I wonder:** Why do both conversations Graham describes seem to have happened later than he claims?",
+      "travelTips": [
+        "**Hace mucho ruido** describes something making a lot of noise. Add the thing causing the problem or the time when it happens.",
+        "**Desde** is useful when explaining when a problem began. Listen for the time expression that follows it.",
+        "**Ya no** means something is no longer happening. Compare *hace ruido* with *ya no hace ruido*."
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Looking Back",
+      "spanishTitle": "Mirando hacia atrás",
+      "intro": "Thursday, Day Twelve. Spanish in order of encounter.",
+      "vocabulary": [
+        [
+          "¿Tienen una cita?",
+          "Do you have an appointment?",
+          "Infers meaning from context and the reception desk"
+        ],
+        [
+          "Tenemos una cita con el inspector Salazar",
+          "We have an appointment with Inspector Salazar",
+          "Adapts the familiar tenemos pattern"
+        ],
+        [
+          "En unos minutos",
+          "In a few minutes",
+          "Understands the receptionist's reply"
+        ],
+        [
+          "Gracias",
+          "Thank you",
+          "Uses naturally"
+        ],
+        [
+          "¿Adentro o afuera?",
+          "Inside or outside?",
+          "Understands from the waiter's gesture"
+        ],
+        [
+          "Afuera, por favor",
+          "Outside, please",
+          "Answers independently"
+        ],
+        [
+          "¿Nos puede traer también un poco de pan tostado?",
+          "Could you also bring us some toast?",
+          "Combines a polite request with familiar un poco"
+        ],
+        [
+          "Claro que sí",
+          "Of course / certainly",
+          "Recognizes an affirmative reply"
+        ]
+      ],
+      "evidence": [],
+      "notes": "**What I know:** Graham described two conversations as happening before the events they concerned had taken place. The case and the messages about Charles's signing support the Thursday timing; Evelyn's own words establish that her decision about the letter was made Tuesday morning. Diego witnessed the push, while Rosa heard the second quarrel and saw its aftermath. I explained the connection to Salazar. Clara has authorized the use of her family documents and messages. The financial records and Charles's draft point to a separate diversion for Graham's benefit.\n\n**What I believe:** Graham killed Charles and Evelyn because both were going to expose his involvement. The police must still establish what happened and test other explanations.\n\n**What I hope:** That Clara will be allowed to make her own choices from now on.",
+      "travelTips": [
+        "**Tenemos una…** can be adapted to explain what you have arranged. Compare *tenemos una reservación* with *tenemos una cita*.",
+        "**¿Nos puede traer…?** is useful when asking a waiter to bring something for you and your companions.",
+        "**También** means also. Add it when you need another item or service."
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Until Next Time",
+      "spanishTitle": "Hasta la próxima",
+      "intro": "Friday and Saturday, Days Thirteen and Fourteen; later, at home.",
+      "vocabulary": [
+        [
+          "Tenemos que salir temprano mañana",
+          "We have to leave early tomorrow",
+          "Explains a travel requirement independently"
+        ],
+        [
+          "Al aeropuerto de Cancún",
+          "To Cancún airport",
+          "Supplies destination"
+        ],
+        [
+          "¿A qué hora sale su vuelo?",
+          "What time does your flight depart?",
+          "Infers from booking confirmation"
+        ],
+        [
+          "¿Cuánto tiempo se tarda en llegar?",
+          "How long does it take to get there?",
+          "Asks about journey time"
+        ],
+        [
+          "¿Puede repetirlo más despacio, por favor?",
+          "Could you repeat that more slowly, please?",
+          "Requests clarification independently"
+        ],
+        [
+          "¿Podría confirmar la hora por escrito?",
+          "Could you confirm the time in writing?",
+          "Requests written confirmation"
+        ],
+        [
+          "Por supuesto",
+          "Of course",
+          "Understands the affirmative response"
+        ],
+        [
+          "¿Ya se van?",
+          "Are you leaving already?",
+          "Infers from familiar ya and Mariana's reply"
+        ],
+        [
+          "Mañana. Volvemos a casa",
+          "Tomorrow. We're going home",
+          "Explains plans"
+        ],
+        [
+          "Muchísimo",
+          "Very much / a great deal",
+          "Answers with emphasis"
+        ],
+        [
+          "Que les vaya bien",
+          "All the best / have a good trip",
+          "Mariana explains"
+        ],
+        [
+          "Gracias por todo",
+          "Thank you for everything",
+          "Uses in farewell"
+        ],
+        [
+          "Espero que nos volvamos a ver",
+          "I hope we see each other again",
+          "Expresses a wish"
+        ],
+        [
+          "Cuídense",
+          "Take care of yourselves",
+          "Looks up Tomás's farewell"
+        ],
+        [
+          "Hasta la próxima",
+          "Until next time",
+          "Uses naturally at home"
+        ]
+      ],
+      "evidence": [],
+      "notes": "**What I know:** Graham faces charges connected with both deaths. The investigations into the foundation continue. The separate hotel receipt discrepancy has been explained, and Lucía has protected Mariana's identity. Clara is making her own decisions about her family's documents and future.\n\n**What I have learned:** Understanding a conversation does not mean understanding every word. Sometimes a familiar expression, a gesture or a question is enough to keep going. I have much more Spanish to learn, but I'm no longer quite so afraid to try.\n\n**What I hope:** That there will be another vacation, another good book and another opportunity to use what I've learned.",
+      "travelTips": [
+        "**Tenemos que…** helps explain something you need to do. Combine it with an action and a time.",
+        "**¿A qué hora…?** asks for the time of a particular event. Listen for this pattern when discussing flights, reservations and appointments.",
+        "**¿Cuánto tiempo se tarda en llegar?** asks about travel duration. Give yourself time to understand the reply or request a written confirmation.",
+        "**¿Podría…?** is a polite way to ask for assistance. Notice how Sally uses it after understanding most of the conversation herself."
+      ]
     }
   ],
   "travelers": {
@@ -620,29 +821,41 @@
   },
   "glossaryPhrases": [
     "¿A nombre de quién?",
+    "¿A qué hora sale su vuelo?",
+    "¿Adentro o afuera?",
+    "Afuera, por favor",
     "Agua, por favor",
     "¿Ahora o después?",
     "¿Ahora?",
+    "Al aeropuerto de Cancún",
     "¿Algo más?",
     "Buenas noches",
     "Buenas tardes",
     "Buenos días",
     "Ciento veinte pesos",
     "Claro",
+    "Claro que sí",
     "¿Con agua mineral o natural?",
     "Creo que hay un error",
     "¿Cuál es la diferencia?",
     "¿Cuánto cuesta?",
+    "¿Cuánto tiempo se tarda en llegar?",
+    "Cuídense",
     "De nada, señora",
+    "¿Desde anoche?",
+    "¿Desde ayer?",
     "Después",
     "Después, por favor",
     "¿Dónde guardo esto?",
     "Dos cafés, por favor",
     "Dos cafés, por favor. Y uno sin azúcar",
     "Dos vasos de agua, por favor",
+    "El aire acondicionado hace mucho ruido por la noche",
     "En el almacén",
+    "En unos minutos",
     "Es más tranquilo por la mañana",
     "Eso es solo la correa",
+    "Espero que nos volvamos a ver",
     "¿Está bien así?",
     "¿Está bien?",
     "¿Está cerca el hotel?",
@@ -650,14 +863,21 @@
     "¿Está picante?",
     "Este es más resistente",
     "Este tiene azúcar. Este no",
+    "Exactamente",
     "Gracias",
+    "Gracias por todo",
     "Gracias, señora",
+    "Hasta la próxima",
     "La llave",
     "La llave del almacén",
     "Lo siento mucho",
+    "Mañana. Volvemos a casa",
+    "Más café, por favor",
     "¿Más café?",
     "¿Me puede ayudar?",
     "Mi tía está ocupada",
+    "Muchas gracias",
+    "Muchísimo",
     "Mucho gusto",
     "Muy bien",
     "Natural, por favor",
@@ -665,26 +885,36 @@
     "No se acerquen, por favor",
     "No sé qué hacer",
     "No, gracias. Eso es todo",
+    "¿Nos puede traer también un poco de pan tostado?",
     "¿Otra cerveza?",
     "¿Para aquí?",
     "Perdón",
     "Pero",
     "Pero, tía…",
+    "¿Podría confirmar la hora por escrito?",
     "Por la mañana",
+    "Por supuesto",
     "Prefiero este, sin azúcar",
     "¿Puede repetirlo más despacio, por favor?",
+    "Que les vaya bien",
     "¿Qué pasó?",
     "Sí, aquí",
     "Sí, claro",
+    "Sí, desde anoche",
     "Sí, mucho mejor. Gracias",
     "Sí, pero tarda un poco",
     "Sí, por favor",
+    "Tenemos que salir temprano mañana",
+    "Tenemos una cita con el inspector Salazar",
     "Tenemos una reservación",
     "Tía",
+    "¿Tienen una cita?",
     "¿Tienen una reservación?",
     "Un poco",
     "Una cerveza, por favor",
     "Una limonada, por favor",
+    "Ya no hace ruido",
+    "¿Ya se van?",
     "Yo lo vi"
   ]
 }
