@@ -1,0 +1,17 @@
+.epub-download-sheet {
+  box-sizing: border-box;
+  width: min(24rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  overflow: auto;
+  padding: 1rem;
+  color: var(--ink);
+  background: var(--surface, var(--paper));
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  font: 1rem/1.45 system-ui, sans-serif;
+}
+.epub-download-sheet::backdrop { background: #0008; }
+.epub-download-sheet h2 { margin: 0; font-size: 1.2rem; }
+.epub-download-sheet input { box-sizing: border-box; width: 100%; }
+.epub-download-sheet form { display: flex; flex-wrap: wrap; gap: .5rem; }
+.epub-download-sheet form button { min-height: 44px; padding: .45rem .65rem; }

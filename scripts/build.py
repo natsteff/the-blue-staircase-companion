@@ -131,7 +131,7 @@ def main():
     dist.mkdir(exist_ok=True)
     files = ["index.html", "app.js", "style.css", "app.webmanifest", "icon-192.png", "icon-512.png",
              "apple-touch-icon.png",
-             "reader.html", "reader.css", "reader.js", "data/notebooks.json", "audio/manifest.json", "assets/the-blue-staircase-front-cover.jpg",
+             "reader.html", "reader.css", "reader.js", "epub-download.css", "epub-download.js", "data/notebooks.json", "audio/manifest.json", "assets/the-blue-staircase-front-cover.jpg",
              "assets/the-blue-staircase-back-cover.jpg"]
     files += [manifest[i]["file"] for i in entries]
     worker = (ROOT / "scripts/service-worker.js").read_text()
