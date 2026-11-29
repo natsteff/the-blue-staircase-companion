@@ -15,6 +15,7 @@ const noBookmarks = document.querySelector('#no-bookmarks');
 const viewport = document.querySelector('#page-viewport');
 const navigation = document.querySelector('#page-navigation');
 const pageNumber = document.querySelector('#page-number');
+const chapterPageNumber = document.querySelector('#chapter-page-number');
 const previous = document.querySelector('#previous-page');
 const next = document.querySelector('#next-page');
 const storageKey = 'blue-staircase-reader';
@@ -36,6 +37,9 @@ let feedbackTimer;
 let page = 0;
 let pageCount = 1;
 let pageStride = 1;
+let paginationKey;
+let pageOffsets = [];
+let bookPageCount = 0;
 let touchStart;
 
 function persist() {
@@ -81,7 +85,8 @@ function savePosition() {
 function showPage(number) {
   page = Math.max(0, Math.min(number, pageCount - 1));
   viewport.scrollLeft = page * pageStride;
-  pageNumber.value = `Page ${page + 1} of ${pageCount}`;
+  chapterPageNumber.value = `${page + 1} of ${pageCount}`;
+  pageNumber.value = `Page ${pageOffsets[sections.indexOf(section)] + page + 1} of ${bookPageCount}`;
   previous.disabled = page === 0 && section === sections[0];
   next.disabled = page === pageCount - 1 && section === sections.at(-1);
   previous.setAttribute('aria-label', page === 0 && !previous.disabled ? 'Previous section' : 'Previous page');
@@ -89,22 +94,54 @@ function showPage(number) {
   savePosition();
 }
 
+function countPages(container, origin, scroll = 0) {
+  const passages = container.querySelectorAll('[data-passage]');
+  const end = passages[passages.length - 1];
+  if (!end) return 1;
+  const range = document.createRange();
+  range.selectNode(end);
+  return 1 + Math.max(0, ...[...range.getClientRects()]
+    .filter(rect => rect.width && rect.height)
+    .map(rect => Math.floor((rect.left - origin + scroll + 1) / pageStride)));
+}
+
+function measureBook() {
+  const frame = document.createElement('div');
+  frame.className = 'page-measurement';
+  frame.inert = true;
+  frame.setAttribute('aria-hidden', 'true');
+  const sample = document.createElement('div');
+  sample.className = 'book-text';
+  frame.append(sample);
+  document.body.append(frame);
+  const origin = frame.getBoundingClientRect().left;
+  bookPageCount = 0;
+  pageOffsets = sections.map(item => {
+    const offset = bookPageCount;
+    sample.dataset.kind = item.kind;
+    sample.innerHTML = item.html;
+    bookPageCount += countPages(sample, origin);
+    return offset;
+  });
+  frame.remove();
+}
+
 function paginate(anchor = {}) {
-  const width = viewport.getBoundingClientRect().width;
-  root.style.setProperty('--page-width', `${width}px`);
-  pageStride = width + parseFloat(getComputedStyle(article).columnGap);
+  const rect = viewport.getBoundingClientRect();
+  root.style.setProperty('--page-width', `${rect.width}px`);
   root.style.setProperty('--page-height', `${viewport.clientHeight}px`);
-  const last = passages.at(-1);
-  const end = document.createRange();
-  if (last) end.selectNode(last);
-  const lastFragments = last
-    ? [...end.getClientRects()].filter(rect => rect.width && rect.height)
-    : [];
-  pageCount = 1 + Math.max(0, ...lastFragments.map(pageOf));
+  const style = getComputedStyle(article);
+  pageStride = rect.width + parseFloat(style.columnGap);
+  const layout = `${rect.width}:${viewport.clientHeight}:${style.fontSize}:${style.columnGap}`;
+  if (layout !== paginationKey) {
+    paginationKey = layout;
+    measureBook();
+  }
+  pageCount = countPages(article, rect.left, viewport.scrollLeft);
   const passage = anchor.passage && document.getElementById(anchor.passage);
   const rects = passage && article.contains(passage) ? [...passage.getClientRects()] : [];
-  const rect = rects[Math.min(anchor.fragment || 0, rects.length - 1)];
-  showPage(rect ? pageOf(rect) : anchor.page === 'last' ? pageCount - 1 : anchor.page || 0);
+  const fragment = rects[Math.min(anchor.fragment || 0, rects.length - 1)];
+  showPage(fragment ? pageOf(fragment) : anchor.page === 'last' ? pageCount - 1 : anchor.page || 0);
 }
 
 function findSection(id) {

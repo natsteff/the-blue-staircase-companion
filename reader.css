@@ -119,7 +119,7 @@ button, summary { cursor: pointer; }
   overflow: hidden;
   touch-action: pan-y pinch-zoom;
 }
-#book-text {
+.book-text {
   width: 100%;
   height: 100%;
   column-width: var(--page-width);
@@ -128,23 +128,23 @@ button, summary { cursor: pointer; }
   font: var(--reading-size)/1.55 Georgia, serif;
   overflow-wrap: anywhere;
 }
-#book-text h1, #book-text h2, #book-text h3 {
+.book-text h1, .book-text h2, .book-text h3 {
   line-height: 1.2;
   break-after: avoid;
   margin-block: .25em .5em;
 }
-#book-text h1 { font-size: 1.4em; }
-#book-text p { margin: 0 0 .7em; widows: 1; orphans: 1; }
-#book-text a { text-underline-offset: .14em; }
-#book-text .reader-image {
+.book-text h1 { font-size: 1.4em; }
+.book-text p { margin: 0 0 .7em; widows: 1; orphans: 1; }
+.book-text a { text-underline-offset: .14em; }
+.book-text .reader-image {
   display: block;
   width: 100%;
   height: max(2rem, calc(var(--page-height) - 3.4em));
   object-fit: contain;
   break-inside: avoid;
 }
-#book-text[data-kind="cover"] .reader-image { height: var(--page-height); }
-#book-text hr { border: 0; border-top: 1px solid var(--line); margin-block: 1em; }
+.book-text[data-kind="cover"] .reader-image { height: var(--page-height); }
+.book-text hr { border: 0; border-top: 1px solid var(--line); margin-block: 1em; }
 .reader-table table { border-collapse: collapse; width: 100%; table-layout: fixed; }
 .reader-table td, .reader-table th { border-bottom: 1px solid var(--line); padding: .3em; text-align: left; }
 #page-navigation { display: grid; grid-template-columns: 3.25rem 1fr 3.25rem; align-items: center; gap: .5rem; padding-top: .35rem; }
@@ -181,7 +181,24 @@ button, summary { cursor: pointer; }
 }
 
 /* The Spanish subtitle sits directly below the English heading. */
-#book-text h1:has(+ .chapter-title-es) { margin-bottom: .25em; }
-#book-text .chapter-title-es { font-size: .85em; }
+.book-text h1:has(+ .chapter-title-es) { margin-bottom: .25em; }
+.book-text .chapter-title-es { font-size: .85em; }
 
-#book-text .title-audio { font-style: inherit; }
+.book-text .title-audio { font-style: inherit; }
+
+#reader-header a { margin-inline-end: auto; }
+#chapter-page-number { flex: none; white-space: nowrap; color: var(--muted); font-size: .8rem; }
+#bookmark-menu .menu-panel { max-width: min(23rem, calc(100vw - 4.5rem)); }
+.page-measurement {
+  position: fixed;
+  inset: 0 auto auto 0;
+  width: var(--page-width);
+  height: var(--page-height);
+  overflow: hidden;
+  visibility: hidden;
+}
+@media (max-width: 400px) {
+  .reader-bar { gap: .35rem; }
+  #back-to-companion { font-size: .85rem; min-height: auto; }
+  .reader-menu summary { padding-inline: .55rem; }
+}

@@ -13,6 +13,14 @@
   <header id="reader-header">
     <div class="reader-bar">
       <a id="back-to-companion" href="./">← Back to Companion App</a>
+      <details class="reader-menu" id="bookmark-menu">
+        <summary>Bookmarks</summary>
+        <div class="menu-panel">
+          <button id="add-bookmark" type="button" disabled>Bookmark this passage</button>
+          <p id="no-bookmarks">No bookmarks yet.</p>
+          <ul id="bookmark-list" aria-label="Saved bookmarks"></ul>
+        </div>
+      </details>
       <details class="reader-menu" id="appearance">
         <summary aria-label="Reading appearance">Aa</summary>
         <div class="menu-panel">
@@ -29,21 +37,14 @@
     </div>
     <div class="reader-bar">
       <select id="sections" aria-label="Go to a section or chapter" disabled></select>
-      <details class="reader-menu" id="bookmark-menu">
-        <summary>Bookmarks</summary>
-        <div class="menu-panel">
-          <button id="add-bookmark" type="button" disabled>Bookmark this passage</button>
-          <p id="no-bookmarks">No bookmarks yet.</p>
-          <ul id="bookmark-list" aria-label="Saved bookmarks"></ul>
-        </div>
-      </details>
+      <output id="chapter-page-number" aria-label="Pages in chapter"></output>
     </div>
   </header>
   <main class="reading-page">
-    <p class="reader-edition">The Blue Staircase · Chapters 1–12 · Preview v1</p>
+    <p class="reader-edition">The Blue Staircase · Chapters 1–12 · Preview v2</p>
     <p id="reader-status" role="status">Opening the book…</p>
     <div id="page-viewport">
-      <article id="book-text" aria-label="Book text"></article>
+      <article id="book-text" class="book-text" aria-label="Book text"></article>
     </div>
     <nav id="page-navigation" aria-label="Page navigation" hidden>
       <button id="previous-page" type="button" aria-label="Previous page">←</button>

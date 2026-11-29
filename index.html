@@ -18,6 +18,7 @@
     <div class="shell brand">
       <div>The Blue Staircase <span>Companion App</span></div>
       <div class="header-actions">
+        <a class="reader-link" href="__EPUB_DOWNLOAD__" download aria-label="Download EPUB">EPUB</a>
         <a class="reader-link" href="reader.html">Reader</a>
         <button id="open-settings" type="button" aria-label="Settings" aria-haspopup="dialog">
           <span aria-hidden="true">⚙︎</span>
@@ -89,7 +90,10 @@
       <button id="open-how-to" type="button">How to Use</button>
       <button id="copy-book-link" type="button">Copy Link</button>
       <button id="share-book-link" type="button" hidden>Share</button>
+    </div>
+    <div class="cover-viewer-actions cover-download-links">
       <a id="book-repository" href="https://github.com/natsteff/the-blue-staircase-companion" target="_blank" rel="noopener">Open Repository</a>
+      <a href="__EPUB_DOWNLOAD__" download>Download EPUB</a>
     </div>
     <p id="cover-share-status" role="status"></p>
     <input id="manual-book-link" type="url" aria-label="Book and companion repository link" readonly hidden>
@@ -127,7 +131,7 @@
     </div>
     <button id="settings-how-to" type="button">How to Use</button>
     <footer>
-      <p class="app-version">Chapters 1–12 · Preview v1<br>TBS Companion App v__APP_VERSION__ · Build __BUILD_REVISION__</p>
+      <p class="app-version">Chapters 1–12 · Preview v2<br>TBS Companion App v__APP_VERSION__ · Build __BUILD_REVISION__</p>
     </footer>
   </dialog>
   <dialog id="how-to" class="app-dialog" aria-labelledby="how-to-title">
@@ -137,10 +141,10 @@
     </header>
     <p>Follow Sally’s case notes, listen to the Spanish she encounters, and practice the phrases you’ve mastered.</p>
     <p class="reading-options">Open <a href="reader.html">Reader</a> to read the book in the built-in e-reader. Tap underlined Spanish words and phrases to hear them as you go.
-      Or <a href="__EPUB_DOWNLOAD__" download>download the EPUB</a> for Apple Books, Kindle, or another reading app and switch back here for audio and practice.</p>
+      Or use the EPUB button on the main screen to download the book for Apple Books, Kindle, or another reading app and switch back here for audio and practice.</p>
     <footer>
       <p id="offline" role="status"></p>
-      <p class="app-version">Chapters 1–12 · Preview v1<br>TBS Companion App v__APP_VERSION__ · Build __BUILD_REVISION__</p>
+      <p class="app-version">Chapters 1–12 · Preview v2<br>TBS Companion App v__APP_VERSION__ · Build __BUILD_REVISION__</p>
     </footer>
   </dialog>
 </body>
