@@ -53,17 +53,17 @@ def generate(entries):
     if not mexican:
         raise SystemExit("Install a Mexican Spanish system voice in Accessibility settings.")
     voice = "Paulina" if "Paulina" in mexican else mexican[0]
-    english = [line.split("en_US")[0].strip() for line in voices.splitlines() if " en_US " in line]
+    english = [line.split("en_GB")[0].strip() for line in voices.splitlines() if " en_GB " in line]
     if not english:
-        raise SystemExit("Install a US English system voice in Accessibility settings.")
-    english_voice = "Samantha" if "Samantha" in english else english[0]
+        raise SystemExit("Install a British English system voice in Accessibility settings.")
+    english_voice = "Daniel" if "Daniel" in english else english[0]
     old = read(MANIFEST)["recordings"] if MANIFEST.exists() else {}
     with tempfile.TemporaryDirectory() as temp:
         wav = Path(temp) / "speech.aiff"
         encoded = Path(temp) / "speech.wav"
         for identity, phrase in entries.items():
             locale = CAST_LOCALES.get(phrase, "es-MX")
-            selected_voice = english_voice if locale == "en-US" else voice
+            selected_voice = english_voice if locale == "en-GB" else voice
             record = dict(text=phrase, voice=selected_voice, locale=locale, file=f"audio/{identity}.wav", status="generated")
             destination = ROOT / record["file"]
             if old.get(identity) != record or not has_audio(destination):

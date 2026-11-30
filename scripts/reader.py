@@ -23,7 +23,7 @@ CAST_LOCALES = {
     )
 }
 CAST_LOCALES.update({
-    name: "en-US" for name in (
+    name: "en-GB" for name in (
         "Sally Mercer", "Nate Mercer", "Margaret Ellison", "Clara Ellison",
         "Richard Ashford", "Graham Bennett", "Anna",
     )
