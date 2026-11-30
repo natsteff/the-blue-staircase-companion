@@ -19,6 +19,8 @@ const chapterPageNumber = document.querySelector('#chapter-page-number');
 const previous = document.querySelector('#previous-page');
 const next = document.querySelector('#next-page');
 const storageKey = 'blue-staircase-reader';
+const revision = '2570b5b52e66383677d65fe5a5a8c90f1ec5aba8e';
+const updateNotice = document.querySelector('#reader-update');
 const audio = new Audio();
 audio.preload = 'none';
 
@@ -164,7 +166,9 @@ function showSection(id, anchor) {
   if (location.hash && location.hash !== `#${section.id}`) {
     history.replaceState(null, '', `#${section.id}`);
   }
-  paginate(anchor);
+  const missingPassage = anchor?.passage && !passages.some(passage => passage.id === anchor.passage);
+  paginate(missingPassage ? {} : anchor);
+  if (missingPassage) announce('This passage changed. Opened the start of the section.');
 }
 
 function turnPage(direction) {
@@ -339,6 +343,18 @@ article.addEventListener('click', async event => {
   }
 });
 
+function dismissUpdate() {
+  updateNotice.hidden = true;
+  settings.seenRevision = revision;
+  persist();
+}
+
+document.querySelector('#restart-book').addEventListener('click', () => {
+  dismissUpdate();
+  showSection(1);
+});
+document.querySelector('#dismiss-update').addEventListener('click', dismissUpdate);
+
 async function openBook() {
   try {
     const response = await fetch('data/reader-book.json');
@@ -349,6 +365,11 @@ async function openBook() {
     }
     const position = settings.position;
     const saved = findSection(position?.chapter);
+    if ((position || bookmarks.length) && settings.seenRevision !== revision) {
+      updateNotice.hidden = false;
+    } else if (!position && !bookmarks.length) {
+      settings.seenRevision = revision;
+    }
     const linked = findSection(location.hash.slice(1));
     status.hidden = true;
     navigation.hidden = false;

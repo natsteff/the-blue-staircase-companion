@@ -4,7 +4,7 @@
 
 ## Quick start: iPhone
 
-1. Download the [Preview v2](https://natsteff.github.io/the-blue-staircase-companion/books/The%20Blue%20Staircase%20-%20Preview%20v2.epub). The [project README](../README.md#read-the-working-draft) also has the current download.
+1. Download the [Preview v2](https://natsteff.github.io/the-blue-staircase-companion/books/preview-v2/The%20Blue%20Staircase%20-%20Preview%20v2.epub). The [project README](../README.md#read-the-working-draft) also has the current download.
 2. If Safari displays a download arrow, tap it to find the downloaded EPUB. Otherwise open the **Files** app, choose **Browse → Downloads** (often under **iCloud Drive** or **On My iPhone**), and locate the `.epub` file. The exact download location depends on Safari settings.
 3. In **Files**, touch and hold the EPUB and choose **Share** (or open the file and tap the Share icon). Choose your reading app:
    - **Books** to read in Apple Books.

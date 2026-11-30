@@ -202,3 +202,13 @@ button, summary { cursor: pointer; }
   #back-to-companion { font-size: .85rem; min-height: auto; }
   .reader-menu summary { padding-inline: .55rem; }
 }
+
+#reader-update:not([hidden]) {
+  margin-bottom: .4rem;
+  padding: .5rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+  font-size: .85rem;
+}
+#reader-update button { min-height: 2rem; padding: .2rem .4rem; }
