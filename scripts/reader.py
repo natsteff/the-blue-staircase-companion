@@ -15,14 +15,41 @@ XLINK_HREF = '{http://www.w3.org/1999/xlink}href'
 IMAGE_EXTENSIONS = {'image/png': '.png', 'image/jpeg': '.jpg'}
 
 
+TRAVELER_TIP = ("el hotel", "la llave")
+CAST_LOCALES = {
+    name: "es-MX" for name in (
+        "Elena Vargas", "Mateo", "Javier", "Teresa", "Mariana",
+        "Adriana Morales", "Inspector Rafael Salazar",
+    )
+}
+CAST_LOCALES.update({
+    name: "en-US" for name in (
+        "Sally Mercer", "Nate Mercer", "Margaret Ellison", "Clara Ellison",
+        "Richard Ashford", "Graham Bennett", "Anna",
+    )
+})
+
+
+def speech_key(phrase):
+    return re.sub(r'(?<!\.)\.$', '', phrase.strip().casefold())
+
+
+def travel_examples(chapter):
+    return [match.group(1) or match.group(2)
+            for tip in chapter.get('travelTips', [])
+            for match in re.finditer(r'\*\*([^*]+)\*\*|\*([^*]+)\*', tip)]
+
+
 def resolve(source, href):
     return posixpath.normpath(posixpath.join(posixpath.dirname(source), unquote(href))) if href else source
 
 
-def render_section(content, audio, section_id, link, image, title_recording=None, glossary_audio=None):
+def render_section(content, audio, section_id, link, image, title_recording=None, glossary_audio=None,
+                   example_audio=None, cast_audio=None):
     choices = '|'.join(re.escape(phrase) for phrase in sorted(audio, key=len, reverse=True))
     pattern = re.compile(rf'(?<!\w)(?:{choices})(?!\w)', re.IGNORECASE) if choices else None
     occurrences = Counter()
+    in_travel_tips = False
 
     def render_text(value):
         if not value:
@@ -35,16 +62,28 @@ def render_section(content, audio, section_id, link, image, title_recording=None
             phrase = match.group()
             file, meaning = audio[phrase.casefold()]
             parts.append(escape(value[start:match.start()]))
-            definition = escape(meaning or 'Not yet translated in this chapter.')
+            definition = '' if meaning == '' else (
+                f' data-meaning="{escape(meaning or "Not yet translated in this chapter.")}"')
             parts.append(f'<button class="spoken" type="button" lang="es-MX" '
-                         f'data-audio="{escape(file)}" data-meaning="{definition}" '
+                         f'data-audio="{escape(file)}"{definition} '
                          f'aria-pressed="false">{escape(phrase)}</button>')
             start = match.end()
         parts.append(escape(value[start:]))
         return ''.join(parts)
 
     def render(element):
+        nonlocal in_travel_tips
         tag = element.tag.rsplit('}', 1)[-1]
+        if tag in {'h1', 'h2', 'h3'}:
+            in_travel_tips = ''.join(element.itertext()) == 'Using Spanish in Your Travels'
+        if tag in {'em', 'strong'}:
+            label = ''.join(element.itertext())
+            name_audio = cast_audio.get(label) if cast_audio and tag == 'strong' else None
+            recording = example_audio.get(speech_key(label)) if in_travel_tips and example_audio else None
+            if name_audio or recording:
+                file, lang = name_audio or (recording, 'es-MX')
+                return (f'<{tag}><button class="spoken" type="button" lang="{lang}" '
+                        f'data-audio="{escape(file)}" aria-pressed="false">{escape(label)}</button></{tag}>')
         if tag not in TAGS:
             raise ValueError(f'Unsupported reader element in {section_id}: {tag}')
         if tag in {'hr', 'br'}:
@@ -165,13 +204,27 @@ def reader_book(path, chapters, travelers, recordings):
 
             audio = {}
             title_recording = None
+            example_audio = None
+            cast_audio = None
             if entry['kind'] == 'chapter':
                 chapter = chapters[entry['id'] - 1]
                 if spanish_title := chapter.get('spanishTitle'):
                     title_recording = (spanish_title, recordings[spanish_title.casefold()])
                 rows = chapter['vocabulary'] + chapter.get('evidence', [])
+                example_audio = {speech_key(p): recordings[speech_key(p)] for p in travel_examples(chapter)}
             elif entry['id'] == 'spanish-phrases-for-travelers':
                 rows = travelers
+                for phrase in TRAVELER_TIP:
+                    key = speech_key(phrase)
+                    audio[key] = recordings[key], ''
+                for row in travelers:
+                    for phrase in row[3] if len(row) > 3 else ():
+                        key = speech_key(phrase)
+                        audio[key] = recordings[key], row[1]
+            elif entry['id'] == 'cast-of-characters':
+                rows = []
+                cast_audio = {name: (recordings[speech_key(name)], locale)
+                              for name, locale in CAST_LOCALES.items()}
             else:
                 rows = []
             for row in rows:
@@ -186,7 +239,8 @@ def reader_book(path, chapters, travelers, recordings):
             else:
                 glossary_audio = recordings if entry['id'] == 'spanishenglish-glossary' else None
                 html = render_section([toc] if entry['kind'] == 'contents' else body,
-                                      audio, entry['id'], link, image, title_recording, glossary_audio)
+                                      audio, entry['id'], link, image, title_recording,
+                                      glossary_audio, example_audio, cast_audio)
             if entry['kind'] == 'chapter' and 'data-audio=' not in html:
                 raise ValueError(f"No tappable passages in chapter {entry['id']}")
             sections.append({**entry, 'html': html})

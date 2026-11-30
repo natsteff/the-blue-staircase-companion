@@ -212,3 +212,5 @@ button, summary { cursor: pointer; }
   font-size: .85rem;
 }
 #reader-update button { min-height: 2rem; padding: .2rem .4rem; }
+
+.reader-table td .spoken { text-align: start; }

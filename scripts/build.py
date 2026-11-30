@@ -12,7 +12,7 @@ import wave
 from urllib.parse import quote
 from zipfile import ZipFile
 from array import array
-from reader import reader_book
+from reader import CAST_LOCALES, TRAVELER_TIP, reader_book, travel_examples
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "data/notebooks.json"
@@ -53,15 +53,21 @@ def generate(entries):
     if not mexican:
         raise SystemExit("Install a Mexican Spanish system voice in Accessibility settings.")
     voice = "Paulina" if "Paulina" in mexican else mexican[0]
+    english = [line.split("en_US")[0].strip() for line in voices.splitlines() if " en_US " in line]
+    if not english:
+        raise SystemExit("Install a US English system voice in Accessibility settings.")
+    english_voice = "Samantha" if "Samantha" in english else english[0]
     old = read(MANIFEST)["recordings"] if MANIFEST.exists() else {}
     with tempfile.TemporaryDirectory() as temp:
         wav = Path(temp) / "speech.aiff"
         encoded = Path(temp) / "speech.wav"
         for identity, phrase in entries.items():
-            record = dict(text=phrase, voice=voice, locale="es-MX", file=f"audio/{identity}.wav", status="generated")
+            locale = CAST_LOCALES.get(phrase, "es-MX")
+            selected_voice = english_voice if locale == "en-US" else voice
+            record = dict(text=phrase, voice=selected_voice, locale=locale, file=f"audio/{identity}.wav", status="generated")
             destination = ROOT / record["file"]
             if old.get(identity) != record or not has_audio(destination):
-                call("say", "-v", voice, "-o", str(wav), phrase)
+                call("say", "-v", selected_voice, "-o", str(wav), phrase)
                 call("afconvert", "-f", "WAVE", "-d", "LEI16@22050", str(wav), str(encoded))
                 if not has_audio(encoded):
                     raise SystemExit(f"Speech service returned silent audio for {phrase!r}.")
@@ -88,6 +94,9 @@ def main():
     phrases.extend(chapter["spanishTitle"] for chapter in book["chapters"]
                    if chapter.get("spanishTitle"))
     phrases.extend(book.get("glossaryPhrases", []))
+    phrases.extend(TRAVELER_TIP)
+    phrases.extend(CAST_LOCALES)
+    phrases.extend(phrase for chapter in book["chapters"] for phrase in travel_examples(chapter))
     if any("evidence" not in chapter and WARNING in chapter["notes"] for chapter in book["chapters"]):
         phrases.append(WARNING)
     previous = read(MANIFEST)["recordings"] if MANIFEST.exists() else {}
