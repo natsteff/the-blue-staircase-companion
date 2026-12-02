@@ -544,6 +544,7 @@ function openQuiz() {
     panel.replaceChildren(heading, ...content);
     heading.focus({preventScroll: true});
     view.scrollTop = 0;
+    return heading;
   }
 
   function startRound(cards) {
@@ -602,21 +603,30 @@ function openQuiz() {
       const audio = node('div', '', 'controls');
       for (const phrase of card.answers) audio.append(playbackControls(phrase, card.answers.length > 1));
       const last = index === round.length - 1;
-      const feedback = [answer, audio];
+      const actions = node('div', '', 'quiz-feedback-actions');
+      actions.append(audio);
       if (!correct && intoEnglish && !multipleChoice) {
-        feedback.push(button('My answer means the same thing', () => {
+        actions.append(button('My answer means the same thing', () => {
           missed.pop();
           reveal(true);
         }));
       }
-      show(correct ? 'Correct' : 'Incorrect, review this phrase', ...feedback,
-        button(last ? 'See Results' : 'Next Question', () => {
-          if (last) results();
-          else {
-            index++;
-            question();
-          }
-        }));
+      const advance = button(last ? 'See Results' : 'Next Question', () => {
+        if (last) results();
+        else {
+          index++;
+          question();
+        }
+      }, 'quiz-advance');
+      const arrow = node('span', ' →');
+      arrow.setAttribute('aria-hidden', 'true');
+      advance.append(arrow);
+      actions.append(advance);
+      const heading = show(correct ? 'Correct' : 'Incorrect', answer, actions);
+      heading.classList.add('quiz-verdict', correct ? 'is-correct' : 'is-incorrect');
+      const icon = node('span', correct ? '✓' : '✕');
+      icon.setAttribute('aria-hidden', 'true');
+      heading.prepend(icon);
     };
     const counter = node('p', 'Question ' + (index + 1) + ' of ' + round.length, 'muted');
     const prompt = node('p', '', 'quiz-prompt');

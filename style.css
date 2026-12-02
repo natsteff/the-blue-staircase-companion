@@ -592,3 +592,33 @@ html:has(#cover-viewer[open]), body:has(#cover-viewer[open]) {
   .brand .reader-link { padding-inline: .45rem; }
   .cover-download-links a { padding-inline: .35rem; }
 }
+
+.quiz-panel .quiz-verdict {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  width: fit-content;
+  padding: .3rem .65rem;
+  border: 1px solid currentColor;
+  border-radius: .4rem;
+  font-size: 1.35rem;
+}
+.quiz-verdict.is-correct { color: #24553d; background: #e0eee2; }
+.quiz-verdict.is-incorrect { color: #8a3043; background: #f8e3e6; }
+.quiz-feedback-actions {
+  display: flex;
+  align-items: start;
+  flex-wrap: wrap;
+  gap: .55rem 1rem;
+}
+.quiz-panel .quiz-advance {
+  margin-inline-start: auto;
+  background: #a1d5fb;
+  border-color: #a1d5fb;
+  color: #142938;
+  font-weight: 700;
+}
+@media (prefers-color-scheme: dark) {
+  .quiz-verdict.is-correct { color: #bdebc9; background: #214837; }
+  .quiz-verdict.is-incorrect { color: #ffc1ca; background: #582e40; }
+}
