@@ -8,7 +8,7 @@
   <a href="https://natsteff.github.io/the-blue-staircase-companion/"><img alt="Open TBS Companion App" src="https://img.shields.io/badge/Open%20Companion-205275?style=for-the-badge"></a>
 </p>
 
-**CHAPTERS 1–12 · Companion v0.12.6 · Preview v2**
+**CHAPTERS 1–12 · Companion v0.13.0 · Preview v3**
 
 The Companion App includes a built-in e-reader for the current draft. Tap underlined Spanish words and phrases to hear them in Mexican Spanish as you read.
 
@@ -26,11 +26,11 @@ A vacation in Playa del Carmen brings Sally Mercer to a hotel with a blue stairc
 ## Read the Working Draft
 
 - **Read in the companion.** Open the [interactive Reader](https://natsteff.github.io/the-blue-staircase-companion/reader.html) and tap underlined Spanish words and phrases to hear them in context. Use the section menu to jump to any part of the EPUB, including the traveler phrases, cast, and glossary. Turn pages with the arrows, a swipe, or the left and right arrow keys. Use **Aa** for font size and theme. The Reader saves your place and bookmarks in your browser.
-- **Read in your preferred app.** [Download The Blue Staircase — Preview v2](https://natsteff.github.io/the-blue-staircase-companion/books/preview-v2/The%20Blue%20Staircase%20-%20Preview%20v2.epub) for Apple Books, Kindle, or another reading app. Switch back to the companion whenever you want to listen or practice.
+- **Read in your preferred app.** [Download The Blue Staircase — Preview v3](https://natsteff.github.io/the-blue-staircase-companion/books/preview-v3/The%20Blue%20Staircase%20-%20Preview%20v3.epub) for Apple Books, Kindle, or another reading app. Switch back to the companion whenever you want to listen or practice.
 
-The EPUB and companion are synchronized to Preview v2. The EPUB includes edition-matched covers and a **Back Cover** entry at the end of the table of contents.
+The EPUB and companion are synchronized to Preview v3. The EPUB includes edition-matched covers and a **Back Cover** entry at the end of the table of contents.
 
-This free review edition contains the all twelve chapters. The chapters, translations, and covers may change substantially.
+This free review edition contains all twelve chapters. The chapters, translations, and covers may change substantially.
 
 **Read on iPhone or iPad.** Download the EPUB, find it in **Files → Downloads**, then choose **Share → Books** for Apple Books or **Share → Kindle** for Kindle. Kindle may ask you to edit the title and author before sending. [Step-by-step Apple Books and Kindle guide](docs/READING_ON_IPHONE.md)
 

@@ -19,13 +19,13 @@ TRAVELER_TIP = ("el hotel", "la llave")
 CAST_LOCALES = {
     name: "es-MX" for name in (
         "Elena Vargas", "Mateo", "Javier", "Teresa", "Mariana",
-        "Adriana Morales", "Inspector Rafael Salazar",
+        "Nicolás (Nico)", "Adriana Morales", "Inspector Rafael Salazar",
     )
 }
 CAST_LOCALES.update({
     name: "en-GB" for name in (
         "Sally Mercer", "Nate Mercer", "Margaret Ellison", "Clara Ellison",
-        "Richard Ashford", "Graham Bennett", "Anna",
+        "Richard Ashford", "Graham Bennett",
     )
 })
 
@@ -37,7 +37,8 @@ def speech_key(phrase):
 def travel_examples(chapter):
     return [match.group(1) or match.group(2)
             for tip in chapter.get('travelTips', [])
-            for match in re.finditer(r'\*\*([^*]+)\*\*|\*([^*]+)\*', tip)]
+            for match in re.finditer(r'\*\*([^*]+)\*\*|\*([^*]+)\*', tip)
+            if match.group(1) != "Este or esta?"]
 
 
 def resolve(source, href):
@@ -210,6 +211,17 @@ def reader_book(path, chapters, travelers, recordings):
                 chapter = chapters[entry['id'] - 1]
                 if spanish_title := chapter.get('spanishTitle'):
                     title_recording = (spanish_title, recordings[spanish_title.casefold()])
+                # Incidental replies and split dialogue stay outside the mastery deck.
+                extras = {
+                    4: {"acerquen": "come closer (plural, in this instruction)"},
+                    7: {"Ah, sí": "Oh, yes"},
+                    8: {"Ah, no": "Oh, no"},
+                    11: {"Sí": "Yes"},
+                    12: {"Mañana": "Tomorrow", "Volvemos a casa": "We're going home"},
+                }
+                for phrase, meaning in extras.get(entry['id'], {}).items():
+                    k = speech_key(phrase)
+                    audio[k] = recordings[k], meaning
                 rows = chapter['vocabulary'] + chapter.get('evidence', [])
                 example_audio = {speech_key(p): recordings[speech_key(p)] for p in travel_examples(chapter)}
             elif entry['id'] == 'spanish-phrases-for-travelers':

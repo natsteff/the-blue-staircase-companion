@@ -17,7 +17,7 @@ from reader import CAST_LOCALES, TRAVELER_TIP, reader_book, travel_examples
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "data/notebooks.json"
 MANIFEST = ROOT / "audio/manifest.json"
-PUBLISHED_BOOKS = ("books/preview-v2/The Blue Staircase - Preview v2.epub",)
+PUBLISHED_BOOKS = ("books/preview-v3/The Blue Staircase - Preview v3.epub",)
 WARNING = "No confíe en él. La llave no es suya."
 
 def key(text):
@@ -65,9 +65,13 @@ def generate(entries):
             locale = CAST_LOCALES.get(phrase, "es-MX")
             selected_voice = english_voice if locale == "en-GB" else voice
             record = dict(text=phrase, voice=selected_voice, locale=locale, file=f"audio/{identity}.wav", status="generated")
+            # Paulina reads isolated esta as the verb está. Guide stress only in synthesis.
+            spoken = {"esta": "ésta", "Esta es más resistente": "Ésta es más resistente"}.get(phrase, phrase)
+            if spoken != phrase:
+                record["synthesisText"] = spoken
             destination = ROOT / record["file"]
             if old.get(identity) != record or not has_audio(destination):
-                call("say", "-v", selected_voice, "-o", str(wav), phrase)
+                call("say", "-v", selected_voice, "-o", str(wav), spoken)
                 call("afconvert", "-f", "WAVE", "-d", "LEI16@22050", str(wav), str(encoded))
                 if not has_audio(encoded):
                     raise SystemExit(f"Speech service returned silent audio for {phrase!r}.")
@@ -94,7 +98,7 @@ def main():
     phrases.extend(chapter["spanishTitle"] for chapter in book["chapters"]
                    if chapter.get("spanishTitle"))
     phrases.extend(book.get("glossaryPhrases", []))
-    phrases.extend(TRAVELER_TIP)
+    phrases.extend(TRAVELER_TIP + ('Mañana', 'Volvemos a casa', 'acerquen'))
     phrases.extend(CAST_LOCALES)
     phrases.extend(phrase for chapter in book["chapters"] for phrase in travel_examples(chapter))
     if any("evidence" not in chapter and WARNING in chapter["notes"] for chapter in book["chapters"]):
@@ -150,7 +154,7 @@ def main():
         target = dist / name
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(ROOT / name, target)
-    (dist / "sw.js").write_text(worker.replace("__REVISION__", revision).replace("__FILES__", json.dumps(list(payloads))))
+    (dist / "sw.js").write_text(worker.replace("__REVISION__", revision).replace("__FILES__", json.dumps([*payloads, *PUBLISHED_BOOKS])))
     (dist / ".nojekyll").touch()
     print(f"Built app {version} ({revision}), book {book['bookVersion']}, with {len(entries)} recordings.")
 

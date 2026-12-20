@@ -36,6 +36,13 @@
       "file": "audio/1f799eb0d66907d3ac80.wav",
       "status": "generated"
     },
+    "e7058bef6aea4d1d70d1": {
+      "text": "Perfecto",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/e7058bef6aea4d1d70d1.wav",
+      "status": "generated"
+    },
     "9a0dbd188b36a55ce2f9": {
       "text": "¿A nombre de quién?",
       "voice": "Paulina",
@@ -386,12 +393,13 @@
       "file": "audio/9cd485ff2e814aeaf5b2.wav",
       "status": "generated"
     },
-    "5312263296f4cf1fb278": {
-      "text": "Este es más resistente",
+    "875a3e6092dc51c90bd7": {
+      "text": "Esta es más resistente",
       "voice": "Paulina",
       "locale": "es-MX",
-      "file": "audio/5312263296f4cf1fb278.wav",
-      "status": "generated"
+      "file": "audio/875a3e6092dc51c90bd7.wav",
+      "status": "generated",
+      "synthesisText": "Ésta es más resistente"
     },
     "311fa934ad3acb253c89": {
       "text": "Creo que hay un error",
@@ -855,11 +863,53 @@
       "file": "audio/cdd0c32da7c8d2368e96.wav",
       "status": "generated"
     },
+    "62debeb1c1380eaaf0ae": {
+      "text": "Ah, no",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/62debeb1c1380eaaf0ae.wav",
+      "status": "generated"
+    },
+    "546300ccbb892e596e5e": {
+      "text": "Ah, sí",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/546300ccbb892e596e5e.wav",
+      "status": "generated"
+    },
+    "4f87498b67d58967fc51": {
+      "text": "Sí",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/4f87498b67d58967fc51.wav",
+      "status": "generated"
+    },
     "86136f8c3600f8d0a8a1": {
       "text": "el hotel",
       "voice": "Paulina",
       "locale": "es-MX",
       "file": "audio/86136f8c3600f8d0a8a1.wav",
+      "status": "generated"
+    },
+    "f968682da39382523ffa": {
+      "text": "Mañana",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/f968682da39382523ffa.wav",
+      "status": "generated"
+    },
+    "d3a18026b4dd90ed964d": {
+      "text": "Volvemos a casa",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/d3a18026b4dd90ed964d.wav",
+      "status": "generated"
+    },
+    "bdc753f0766dbf6d113f": {
+      "text": "acerquen",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/bdc753f0766dbf6d113f.wav",
       "status": "generated"
     },
     "898126a8d49263932179": {
@@ -895,6 +945,13 @@
       "voice": "Paulina",
       "locale": "es-MX",
       "file": "audio/a410b5bf29327087f83e.wav",
+      "status": "generated"
+    },
+    "c7048e0aa91efc8fba16": {
+      "text": "Nicolás (Nico)",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/c7048e0aa91efc8fba16.wav",
       "status": "generated"
     },
     "7031889f5de1b1e12ba3": {
@@ -953,13 +1010,6 @@
       "file": "audio/9b14834858c765c69070.wav",
       "status": "generated"
     },
-    "55579b557896d0ce1764": {
-      "text": "Anna",
-      "voice": "Daniel",
-      "locale": "en-GB",
-      "file": "audio/55579b557896d0ce1764.wav",
-      "status": "generated"
-    },
     "818d0ad8630eccccde37": {
       "text": "Prefiero este…",
       "voice": "Paulina",
@@ -986,6 +1036,28 @@
       "voice": "Paulina",
       "locale": "es-MX",
       "file": "audio/97ff8dc4954350027a42.wav",
+      "status": "generated"
+    },
+    "b3aa33b34e1b14e4cf3e": {
+      "text": "este",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/b3aa33b34e1b14e4cf3e.wav",
+      "status": "generated"
+    },
+    "2d98c0c5592a747cd6db": {
+      "text": "esta",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/2d98c0c5592a747cd6db.wav",
+      "status": "generated",
+      "synthesisText": "ésta"
+    },
+    "078152646a02d9ad8e73": {
+      "text": "la correa",
+      "voice": "Paulina",
+      "locale": "es-MX",
+      "file": "audio/078152646a02d9ad8e73.wav",
       "status": "generated"
     },
     "b0164d82e60d4addc2ed": {

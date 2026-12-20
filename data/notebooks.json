@@ -1,5 +1,5 @@
 {
-  "bookVersion": "preview-v2",
+  "bookVersion": "preview-v3",
   "latestReleasedChapter": 12,
   "chapters": [
     {
@@ -32,6 +32,11 @@
           "Tenemos una reservación",
           "We have a reservation",
           "Uses at reception"
+        ],
+        [
+          "Perfecto",
+          "Perfect / great",
+          "Recognizes the similarity to English"
         ],
         [
           "¿A nombre de quién?",
@@ -201,7 +206,7 @@
         ]
       ],
       "evidence": [],
-      "notes": "**What I know:** Graham helped Clara's family when her father died. Richard intends to send a statement to a solicitor tomorrow. Margaret wanted them to do something together instead. Adriana has written about New Horizons before.\n\n**What I wonder:** What made Clara so unhappy at the reception? I hope she and Margaret manage to talk. Nate and I have a new beach to explore tomorrow."
+      "notes": "**What I know:** Graham helped Clara's family when her father died. Richard intends to sign his statement by tomorrow morning and send it to the lawyer. Margaret wanted them to do something together instead. Adriana has written about New Horizons before.\n\n**What I wonder:** What made Clara so unhappy at the reception? I hope she and Margaret manage to talk. Nate and I have a new beach to explore tomorrow."
     },
     {
       "number": 4,
@@ -212,7 +217,7 @@
         [
           "No se acerquen, por favor",
           "Please don't come closer",
-          "Understands Elena's gesture; meaning confirmed by context"
+          "Elena's gesture makes the meaning clear. She uses *acerquen* because she's addressing both guests."
         ],
         [
           "¿Está bien?",
@@ -226,7 +231,7 @@
         ]
       ],
       "evidence": [],
-      "notes": "**What I know:** Richard Ashford died this morning. Javier says he witnessed a push and heard Richard say, “You promised me she would never have to read it.” He could not identify the other person. Javier saw Richard with the repaired leather case earlier. He told the police. I told Inspector Salazar what I heard yesterday and what Graham said about intending to meet Richard today but not seeing him.\n\n**What I wonder:** Who was Richard speaking about? Was his disagreement with Margaret connected to what happened? I hope Javier has someone to talk to."
+      "notes": "**What I know:** Richard Ashford died this morning. Javier says he witnessed a push and heard Richard say, “I'm not covering for you anymore.” He could not identify the other person. Javier saw Richard with the repaired leather case earlier. He told the police. I told Inspector Salazar what I heard yesterday and what Graham said about intending to meet Richard today but not seeing him.\n\n**What I wonder:** Who was Richard covering for? Was his disagreement with Margaret connected to what happened? I hope Javier has someone to talk to."
     },
     {
       "number": 5,
@@ -376,7 +381,7 @@
         ]
       ],
       "evidence": [],
-      "notes": "**What I know:** Clara says Graham told her he and Margaret would make sure she never had to read her father's papers. Clara understood that the adults could deal with the legal papers without requiring her to read them. I told Salazar about the promise with Clara's permission. Mariana remembers Graham carrying the leather case on Friday. I passed this additional observation on to Salazar. Edward admitted in a letter to signing documents he knew were wrong, but denied taking some missing money, according to Clara.\n\n**What I wonder:** Was Richard speaking about Clara when Javier heard him? Did someone make a promise to Richard as well?",
+      "notes": "**What I know:** Mariana remembers Graham leaving a leather bag behind the bar on Friday and coming back for it. I told Salazar. Clara says her father wrote to Margaret admitting he'd signed things he knew were wrong. He denied taking the missing money.\n\n**What I wonder:** What was Edward trying to tell Clara when she wouldn't listen?",
       "travelTips": [
         "**Prefiero este…** — I prefer this one. Point to your choice, then explain why or add a preference.",
         "**Sin azúcar** — without sugar. The pattern *sin* plus an ingredient is useful when ordering food or drinks.",
@@ -400,7 +405,7 @@
           "Uses a traveler-sheet expression to clarify a reply"
         ],
         [
-          "Este es más resistente",
+          "Esta es más resistente",
           "This one is stronger / more durable",
           "Understands from demonstration and Nate's suggestion"
         ],
@@ -421,8 +426,9 @@
         ]
       ],
       "evidence": [],
-      "notes": "**What I know:** Margaret says she and Richard intended to disclose past wrongdoing, but disagreed about doing it together. Adriana has confirmed foundation payments to businesses connected to a criminal investigation. Graham returned the repaired case to Margaret and said he had kept it with him since Wednesday evening. I told Salazar about the discrepancy with Javier's Thursday sighting. Margaret intends to give evidence at Thursday's trustee meeting and has independent advice and copies with her solicitor. The solicitor has copies of Richard's letters from after Edward's death. Margaret says her firsthand knowledge is needed to explain matters that the surviving records cannot establish on their own.\n\n**What I wonder:** Why would Graham say he had kept the case since Wednesday if Richard still had it Thursday? Could Richard have borrowed it back? Who outside the foundation knew about the intended disclosures?",
+      "notes": "**What I know:** Margaret and Richard disagreed about whether to speak together. Adriana traced foundation payments to two businesses linked to a criminal investigation. Graham handed Margaret the repaired case. He said he'd had it with him since Wednesday evening. I told Salazar about the discrepancy with Javier's Thursday sighting. Margaret has spoken to Salazar. She plans to tell the trustees on Thursday who approved the payments and why. She remembers Edward signing for a delivery that never came.\n\n**What I wonder:** Why would Graham say he had kept the case since Wednesday if Richard still had it Thursday? Could Richard have borrowed it back? Who outside the foundation knew about the intended disclosures?",
       "travelTips": [
+        "**Este or esta?** In Chapter Seven, *este* meant “this one” when Sally chose a juice. Here the shopkeeper says *esta* because she means *la correa*, the strap. The choice follows the gender of the Spanish noun.",
         "**Creo que hay un error.** This is a polite way to raise a concern without accusing someone.",
         "**¿Está incluido en el precio?** Use this when checking whether a service, charge or extra item is included.",
         "**¿Puede repetirlo más despacio, por favor?** Ask for a slower reply before giving up on a conversation. A gesture, label or written number can help you understand the answer."
@@ -491,7 +497,7 @@
         ]
       ],
       "evidence": [],
-      "notes": "**What I know:** Margaret said it had never occurred to her before she woke up this morning to give Clara Edward's original letter. Clara wasn't ready to take it. Mateo says Teresa found Margaret injured near the gallery steps. He thought she had fallen, but he didn't know what had happened. Margaret died at the hospital. Graham said he had not spoken to her today. Nate and I have moved to another hotel and provided our contact information.\n\n**What I wonder:** How Clara is going to manage after losing her mother so suddenly. Nothing else seems particularly important tonight.",
+      "notes": "**What I know:** Mateo said Teresa found Margaret hurt near the steps in the covered gallery. He thought she'd fallen. Clara told me late this afternoon that her mother hadn't woken up. Nate and I moved to another hotel this evening and gave Salazar the address.\n\n**What I wonder:** If Richard hadn't died here, would I have given a second thought to how Margaret fell? I hope there's better news when I call Clara in the morning.",
       "travelTips": [
         "**¿Algo más?** is a common follow-up when ordering or shopping. Listen for it rather than assuming the conversation is finished.",
         "**Eso es todo** is a useful way to finish an order.",
@@ -546,7 +552,7 @@
         ]
       ],
       "evidence": [],
-      "notes": "**What I know:** Clara says the inspector is investigating Margaret's death as a possible murder, not simply an accidental fall. Teresa told the police about the argument she heard before finding Margaret injured; she shared the details with me today through Mateo. She understood Margaret to mean that Clara would keep the letter. I told Salazar what Margaret said at breakfast: she had not previously considered giving Clara the original letter. I also reported the similarity between what Javier and Teresa heard. Adriana has identified differences in the hotel reception receipts.\n\n**What I wonder:** Were both deaths connected to the same promise about Clara? Who knew enough about the family's affairs to want those papers kept from her?",
+      "notes": "**What I know:** Margaret told me she missed the last step. She was alone. Clara told the foundation her mother wanted another date to speak to the trustees. Margaret died in the hospital this evening. Salazar is investigating what happened there.\n\n**What I keep hearing:** Margaret telling Clara to give me the good news.",
       "travelTips": [
         "**Hace mucho ruido** describes something making a lot of noise. Add the thing causing the problem or the time when it happens.",
         "**Desde** is useful when explaining when a problem began. Listen for the time expression that follows it.",
@@ -601,7 +607,7 @@
         ]
       ],
       "evidence": [],
-      "notes": "**What I know:** Graham described two conversations as happening before the events they concerned had taken place. The case and the messages about Richard's signing support the Thursday timing; Margaret's own words establish that she had not considered giving Clara the original letter before Tuesday morning. Javier witnessed the push, while Teresa heard the second quarrel and saw its aftermath. I explained the connection to Salazar. Clara has authorized the use of her family documents and messages. The financial records and Richard's draft point to a separate diversion for Graham's benefit. Richard could explain the instructions he received, and Margaret could independently confirm parts of his account. Richard's Thursday message also said he had been warned Clara would have to read his statement if he proceeded.\n\n**What I believe:** Graham killed Richard and Margaret because both were going to expose his involvement. I think he used his undertaking to protect Clara as a way of pressuring Richard into silence, and hoped that without the two witnesses the remaining documents would be harder to use against him. The police must still establish what happened and test other explanations.\n\n**What I hope:** That Clara will be allowed to make her own choices from now on.",
+      "notes": "**What I know:** Graham said Richard showed him the signed statement on Wednesday evening. Clara says the lawyer watched Richard sign it Thursday morning. Graham told me he never saw Richard that day. The signed statement was missing from the case. Clara sent Salazar the recording.\n\n**What I wonder:** Who wanted Margaret dead after she woke up? Clara saw Teresa with a young man at the hospital. Teresa says she went alone. I've told Salazar.",
       "travelTips": [
         "**Tenemos una…** can be adapted to explain what you have arranged. Compare *tenemos una reservación* with *tenemos una cita*.",
         "**¿Nos puede traer…?** is useful when asking a waiter to bring something for you and your companions.",
@@ -691,7 +697,7 @@
         ]
       ],
       "evidence": [],
-      "notes": "**What I know:** Graham faces charges connected with both deaths. The investigations into the foundation continue. The separate hotel receipt discrepancy has been explained, and Adriana has protected Mariana's identity. Clara has received Edward's original letter and is making her own decisions about her family's documents and future.\n\n**What I have learned:** Understanding a conversation does not mean understanding every word. Sometimes a familiar expression, a gesture or a question is enough to keep going. I have much more Spanish to learn, but I'm no longer quite so afraid to try.\n\n**What I hope:** That there will be another vacation, another good book and another opportunity to use what I've learned.",
+      "notes": "**What I know:** Graham pushed Richard and took the statement in which Richard admitted helping him blame Edward for the theft. Margaret fell by accident. She was murdered later because she could identify the people behind the false payments. Clara told us what the police had learned about Nico and Teresa and the threats against them.\n\n**What I have learned:** Understanding a conversation does not mean understanding every word. Sometimes a familiar expression, a gesture or a question is enough to keep going. I have much more Spanish to learn, but I'm no longer quite so afraid to try.\n\n**What I hope:** That there will be another vacation, another good book and another opportunity to use what I've learned.",
       "travelTips": [
         "**Tenemos que…** helps explain something you need to do. Combine it with an action and a time.",
         "**¿A qué hora…?** asks for the time of a particular event. Listen for this pattern when discussing flights, reservations and appointments.",
@@ -825,6 +831,8 @@
     "¿Adentro o afuera?",
     "Afuera, por favor",
     "Agua, por favor",
+    "Ah, no",
+    "Ah, sí",
     "¿Ahora o después?",
     "¿Ahora?",
     "Al aeropuerto de Cancún",
@@ -861,7 +869,7 @@
     "¿Está cerca el hotel?",
     "¿Está incluido en el precio?",
     "¿Está picante?",
-    "Este es más resistente",
+    "Esta es más resistente",
     "Este tiene azúcar. Este no",
     "Exactamente",
     "Gracias",
@@ -889,6 +897,7 @@
     "¿Otra cerveza?",
     "¿Para aquí?",
     "Perdón",
+    "Perfecto",
     "Pero",
     "Pero, tía…",
     "¿Podría confirmar la hora por escrito?",
@@ -898,6 +907,7 @@
     "¿Puede repetirlo más despacio, por favor?",
     "Que les vaya bien",
     "¿Qué pasó?",
+    "Sí",
     "Sí, aquí",
     "Sí, claro",
     "Sí, desde anoche",

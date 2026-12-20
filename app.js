@@ -866,6 +866,13 @@ async function loadJSON(url) {
 async function start() {
   const [data, audio] = await Promise.all([loadJSON('data/notebooks.json'), loadJSON('audio/manifest.json')]);
   book = data;
+  // Preserve the old key for rollback. Never overwrite subsequent v3 study.
+  const oldStrap = speechKey('Este es más resistente');
+  const newStrap = speechKey('Esta es más resistente');
+  if (progress[newStrap] == null && ['Learning', 'Mastered'].includes(progress[oldStrap])) {
+    progress[newStrap] = progress[oldStrap];
+    saveStore(progressKey, progress);
+  }
   recordings = new Map(Object.values(audio.recordings).map(record => [speechKey(record.text), record]));
   for (const [legacy, parts] of [['sí / no', ['sí', 'no']], ['señora / señor', ['señora', 'señor']]]) {
     if (progress[legacy] === 'Mastered') {
